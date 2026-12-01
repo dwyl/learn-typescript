@@ -5,7 +5,7 @@
   "devDependencies": {
     "@tapjs/typescript": "^3.5.12",
     "nyc": "^18.0.0",
-    "tap": "^21.8.0",
+    "tap": "^21.8.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   },
