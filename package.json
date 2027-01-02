@@ -7,7 +7,7 @@
     "nyc": "^18.0.0",
     "tap": "^21.8.2",
     "tsx": "^4.23.18",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "scripts": {
     "test": "nyc --reporter=lcov tap ./add.test.ts",
